@@ -33,7 +33,6 @@ public class HomeActivity extends AppCompatActivity {
         calculatorButton.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                Toast.makeText(HomeActivity.this, "Navigate to Calculator Activity", Toast.LENGTH_SHORT).show();
                 startCalculatorActivity();
             }
         });
