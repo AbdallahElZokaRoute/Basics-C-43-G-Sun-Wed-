@@ -49,5 +49,6 @@ public class HomeActivity extends AppCompatActivity {
     private void startCalculatorActivity() {
         Intent intent = new Intent(this, CalculatorActivity.class);
         startActivity(intent);
+        Log.e("Tag", "startCalculatorActivity: Navigate to Calculator Activity " );
     }
 }
