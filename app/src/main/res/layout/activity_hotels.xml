@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/constraint_layout_main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+    <!--
+            Recycler View
+
+          Jetpack Compose,
+                State Hoisting  ,
+
+
+                    state
+
+                     -                +
+                 Composables
+
+       -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/available_hotels_text"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/rounded_blue_shape"
+                android:gravity="center"
+                android:text="@string/available_hotels"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                app:layout_constraintHeight_percent="0.06"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/hotel_sharm_el_sheikh"
+                android:layout_width="0dp"
+                android:layout_height="231dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="8dp"
+                android:adjustViewBounds="true"
+                android:scaleType="centerCrop"
+                android:src="@drawable/hotel_sharm_el_skeikh"
+                app:layout_constraintEnd_toStartOf="@id/hotel_alex"
+                app:layout_constraintHeight_percent="0.2"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/available_hotels_text"
+                app:shapeAppearanceOverlay="@style/Rounded_Image_View" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="8dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/rounded_blue_shape"
+                android:gravity="center"
+                android:paddingVertical="8dp"
+                android:text="Sharm ElSheikh"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                app:layout_constraintBottom_toBottomOf="@id/hotel_sharm_el_sheikh"
+                app:layout_constraintEnd_toEndOf="@id/hotel_sharm_el_sheikh"
+                app:layout_constraintStart_toStartOf="@id/hotel_sharm_el_sheikh" />
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/hotel_alex"
+                android:layout_width="0dp"
+                android:layout_height="231dp"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="16dp"
+                android:adjustViewBounds="true"
+                android:scaleType="centerCrop"
+                android:src="@drawable/hotel_alex"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/hotel_sharm_el_sheikh"
+                app:layout_constraintTop_toBottomOf="@id/available_hotels_text"
+                app:shapeAppearanceOverlay="@style/Rounded_Image_View" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="8dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/rounded_blue_shape"
+                android:gravity="center"
+                android:paddingVertical="8dp"
+                android:text="Alexandria"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                app:layout_constraintBottom_toBottomOf="@id/hotel_alex"
+                app:layout_constraintEnd_toEndOf="@id/hotel_alex"
+                app:layout_constraintStart_toStartOf="@id/hotel_alex" />
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/hotel_dahab"
+                android:layout_width="0dp"
+                android:layout_height="231dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="8dp"
+                android:adjustViewBounds="true"
+                android:scaleType="centerCrop"
+                android:src="@drawable/dahab"
+                app:layout_constraintEnd_toStartOf="@id/hotel_marasy"
+                app:layout_constraintHeight_percent="0.2"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/hotel_sharm_el_sheikh"
+                app:shapeAppearanceOverlay="@style/Rounded_Image_View" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="8dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/rounded_blue_shape"
+                android:gravity="center"
+                android:paddingVertical="8dp"
+                android:text="Dahab"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                app:layout_constraintBottom_toBottomOf="@id/hotel_dahab"
+                app:layout_constraintEnd_toEndOf="@id/hotel_dahab"
+                app:layout_constraintStart_toStartOf="@id/hotel_dahab" />
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/hotel_marasy"
+                android:layout_width="0dp"
+                android:layout_height="231dp"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="16dp"
+                android:adjustViewBounds="true"
+                android:scaleType="centerCrop"
+                android:src="@drawable/marasy"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/hotel_dahab"
+                app:layout_constraintTop_toBottomOf="@id/hotel_sharm_el_sheikh"
+                app:shapeAppearanceOverlay="@style/Rounded_Image_View" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="8dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/rounded_blue_shape"
+                android:gravity="center"
+                android:paddingVertical="8dp"
+                android:text="Alexandria"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                app:layout_constraintBottom_toBottomOf="@id/hotel_marasy"
+                app:layout_constraintEnd_toEndOf="@id/hotel_marasy"
+                app:layout_constraintStart_toStartOf="@id/hotel_marasy" />
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/hotel_nile"
+                android:layout_width="0dp"
+                android:layout_height="231dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="8dp"
+                android:adjustViewBounds="true"
+                android:scaleType="centerCrop"
+                android:src="@drawable/nile"
+                app:layout_constraintEnd_toStartOf="@id/hotel_marasy"
+                app:layout_constraintHeight_percent="0.2"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/hotel_dahab"
+                app:shapeAppearanceOverlay="@style/Rounded_Image_View" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="8dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/rounded_blue_shape"
+                android:gravity="center"
+                android:paddingVertical="8dp"
+                android:text="Dahab"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                app:layout_constraintBottom_toBottomOf="@id/hotel_nile"
+                app:layout_constraintEnd_toEndOf="@id/hotel_nile"
+                app:layout_constraintStart_toStartOf="@id/hotel_nile" />
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/hotel_aswan"
+                android:layout_width="0dp"
+                android:layout_height="231dp"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="16dp"
+                android:adjustViewBounds="true"
+                android:scaleType="centerCrop"
+                android:src="@drawable/aswan"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/hotel_nile"
+                app:layout_constraintTop_toBottomOf="@id/hotel_dahab"
+                app:shapeAppearanceOverlay="@style/Rounded_Image_View" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="8dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/rounded_blue_shape"
+                android:gravity="center"
+                android:paddingVertical="8dp"
+                android:text="Alexandria"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                app:layout_constraintBottom_toBottomOf="@id/hotel_aswan"
+                app:layout_constraintEnd_toEndOf="@id/hotel_aswan"
+                app:layout_constraintStart_toStartOf="@id/hotel_aswan" />
+
+            <TextView
+                android:id="@+id/end_hotels_text"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/rounded_blue_shape"
+                android:gravity="center"
+
+                android:text="@string/end_of_hotels"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintHeight_percent="0.06"
+                app:layout_constraintTop_toBottomOf="@id/hotel_nile" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Basics C43 G Sun Wed</string>
+    <string name="email">البريد الإلكتروني : </string>
+    <string name="password">كلمة المرور:</string>
+    <string name="login">تسجيل الدخول</string>
+</resources>
